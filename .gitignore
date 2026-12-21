@@ -1,0 +1,9 @@
+data/uploads/*
+!data/uploads/.gitkeep
+.env
+data/uci/*.csv
+__pycache__/
+.venv/
+*.sqlite
+.pytest_cache/
+logs/
